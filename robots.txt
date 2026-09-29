@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://web.buzyvr94579.cn/sitemap.xml
